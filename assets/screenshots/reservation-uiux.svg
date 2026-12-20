@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#101827"/>
+  <rect x="32" y="32" width="736" height="436" rx="12" fill="#171D26" stroke="#2D3748" stroke-width="1.5"/>
+  <rect x="32" y="32" width="736" height="48" rx="12" fill="#1D2533"/>
+  <circle cx="62" cy="56" r="5" fill="#D6B77A" opacity="0.8"/>
+  <circle cx="80" cy="56" r="5" fill="#777B85" opacity="0.5"/>
+  <circle cx="98" cy="56" r="5" fill="#777B85" opacity="0.5"/>
+  <text x="130" y="61" fill="#F4EFE4" font-family="monospace" font-size="13" opacity="0.75">FIGMA PROTOTYPE // AIRLINE &amp; RAILWAY RESERVATION</text>
+  <!-- Left panel: Search & Route -->
+  <rect x="64" y="108" width="320" height="328" rx="8" fill="#101827" stroke="#283244"/>
+  <text x="88" y="142" fill="#D6B77A" font-family="monospace" font-size="12" letter-spacing="1.5">BOOKING FLOW // 01</text>
+  <rect x="88" y="164" width="128" height="34" rx="6" fill="#3157D5"/>
+  <text x="118" y="186" fill="#FFFFFF" font-family="sans-serif" font-size="13" font-weight="600">Flights</text>
+  <rect x="228" y="164" width="132" height="34" rx="6" fill="#202B3B"/>
+  <text x="266" y="186" fill="#F4EFE4" font-family="sans-serif" font-size="13" opacity="0.8">Railways</text>
+  <rect x="88" y="218" width="272" height="44" rx="6" fill="#171D26" stroke="#2D3748"/>
+  <text x="104" y="245" fill="#F4EFE4" font-family="monospace" font-size="13">COK  →  BLR  ·  12 NOV</text>
+  <rect x="88" y="276" width="272" height="44" rx="6" fill="#171D26" stroke="#2D3748"/>
+  <text x="104" y="303" fill="#777B85" font-family="monospace" font-size="12">PASSENGERS: 01 ADULT · WINDOW</text>
+  <rect x="88" y="346" width="272" height="44" rx="6" fill="#F4EFE4"/>
+  <text x="156" y="373" fill="#101827" font-family="monospace" font-size="13" font-weight="700">SEARCH ROUTES</text>
+  <!-- Right panel: Seat Map -->
+  <rect x="412" y="108" width="324" height="328" rx="8" fill="#101827" stroke="#283244"/>
+  <text x="436" y="142" fill="#D6B77A" font-family="monospace" font-size="12" letter-spacing="1.5">SEAT SELECTION // 02</text>
+  <g transform="translate(456, 174)">
+    <rect x="0" y="0" width="38" height="38" rx="6" fill="#202B3B" stroke="#3B4963"/>
+    <rect x="48" y="0" width="38" height="38" rx="6" fill="#202B3B" stroke="#3B4963"/>
+    <rect x="136" y="0" width="38" height="38" rx="6" fill="#202B3B" stroke="#3B4963"/>
+    <rect x="184" y="0" width="38" height="38" rx="6" fill="#3157D5"/>
+    <rect x="0" y="52" width="38" height="38" rx="6" fill="#202B3B" stroke="#3B4963"/>
+    <rect x="48" y="52" width="38" height="38" rx="6" fill="#D6B77A"/>
+    <rect x="136" y="52" width="38" height="38" rx="6" fill="#202B3B" stroke="#3B4963"/>
+    <rect x="184" y="52" width="38" height="38" rx="6" fill="#202B3B" stroke="#3B4963"/>
+    <rect x="0" y="104" width="38" height="38" rx="6" fill="#202B3B" stroke="#3B4963"/>
+    <rect x="48" y="104" width="38" height="38" rx="6" fill="#202B3B" stroke="#3B4963"/>
+    <rect x="136" y="104" width="38" height="38" rx="6" fill="#3157D5"/>
+    <rect x="184" y="104" width="38" height="38" rx="6" fill="#202B3B" stroke="#3B4963"/>
+  </g>
+  <text x="436" y="388" fill="#F4EFE4" font-family="monospace" font-size="12" opacity="0.7">END-TO-END RESERVATION UX</text>
+</svg>

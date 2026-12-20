@@ -1,0 +1,274 @@
+/* ==========================================================================
+   THE HIDDEN ROOM — Base, Reset, Typography & Shared Primitives
+   ========================================================================== */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 84px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.65;
+  color: var(--archive-ivory);
+  background-color: #08090D;
+  overflow-x: hidden;
+}
+
+main,
+.site-footer {
+  position: relative;
+  z-index: 1;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  background: none;
+  border: none;
+  color: inherit;
+}
+
+ul, ol {
+  list-style: none;
+}
+
+:focus-visible {
+  outline: 2px solid var(--archive-gold);
+  outline-offset: 3px;
+}
+
+.light-surface :focus-visible {
+  outline-color: var(--record-cobalt);
+}
+
+/* Skip Link */
+.skip-link {
+  position: fixed;
+  top: -100px;
+  left: 16px;
+  z-index: 1000;
+  background: var(--archive-gold);
+  color: var(--archive-navy);
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 600;
+  padding: 10px 16px;
+  border-radius: var(--radius-sm);
+  transition: top var(--t-fast) ease;
+}
+
+.skip-link:focus {
+  top: 16px;
+}
+
+/* Scroll Progress Bar */
+.scroll-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 2px;
+  width: 0%;
+  background: linear-gradient(90deg, rgba(244, 245, 248, 0.85), var(--archive-gold));
+  z-index: 200;
+  pointer-events: none;
+  transition: width 60ms linear;
+}
+
+/* Container & Section Surfaces */
+.container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding-inline: var(--gutter);
+}
+
+.section {
+  position: relative;
+  padding-block: var(--section-pad-y);
+}
+
+.dark-surface {
+  background-color: var(--archive-navy);
+  color: var(--archive-ivory);
+}
+
+.dark-surface--alt {
+  background-color: var(--archive-charcoal);
+  color: var(--archive-ivory);
+}
+
+.light-surface {
+  background-color: var(--record-ivory);
+  backdrop-filter: blur(10px);
+  border-top: 1px solid var(--archive-border);
+  color: var(--record-ink);
+}
+
+.light-surface--beige {
+  background-color: var(--record-beige);
+  backdrop-filter: blur(10px);
+  border-top: 1px solid var(--archive-border);
+  color: var(--record-ink);
+}
+
+/* Editorial Section Header */
+.archive-header {
+  display: grid;
+  gap: 14px;
+  margin-bottom: clamp(40px, 5vw, 64px);
+  max-width: 720px;
+}
+
+.archive-ref {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--archive-gold);
+}
+
+.light-surface .archive-ref,
+.light-surface--beige .archive-ref {
+  color: var(--archive-gold);
+}
+
+.archive-ref::before {
+  content: "";
+  width: 24px;
+  height: 1px;
+  background-color: currentColor;
+  opacity: 0.7;
+}
+
+.section-heading {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: clamp(2rem, 4vw, 3.1rem);
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+}
+
+.section-heading em {
+  font-style: italic;
+  font-weight: 500;
+}
+
+/* Buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 44px;
+  padding: 12px 24px;
+  border-radius: var(--radius-sm);
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  transition: transform var(--t-fast) var(--ease-editorial),
+              background-color var(--t-fast) ease,
+              border-color var(--t-fast) ease,
+              color var(--t-fast) ease,
+              box-shadow var(--t-fast) ease;
+}
+
+.btn:hover {
+  transform: translateY(-1px);
+}
+
+.btn-primary {
+  background-color: var(--archive-ivory);
+  color: #08090D;
+  border: 1px solid var(--archive-ivory);
+  font-weight: 600;
+}
+
+.btn-primary:hover {
+  background-color: #FFFFFF;
+  border-color: #FFFFFF;
+  box-shadow: 0 10px 28px -10px rgba(244, 245, 248, 0.45);
+}
+
+.btn-gold-outline {
+  background-color: transparent;
+  color: var(--archive-ivory);
+  border: 1px solid var(--archive-gold-line);
+}
+
+.btn-gold-outline:hover {
+  background-color: var(--archive-gold-dim);
+  border-color: var(--archive-gold);
+  color: var(--archive-gold);
+}
+
+.btn-light-outline {
+  background-color: transparent;
+  color: var(--record-ink);
+  border: 1px solid var(--record-border-strong);
+}
+
+.btn-light-outline:hover {
+  border-color: var(--record-cobalt);
+  color: var(--record-cobalt);
+  background-color: var(--record-cobalt-tint);
+}
+
+/* Subtle Reveal Animation */
+.reveal {
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity var(--t-slow) var(--ease-editorial),
+              transform var(--t-slow) var(--ease-editorial);
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

@@ -1,0 +1,55 @@
+/* ==========================================================================
+   THE HIDDEN ROOM — Black Hole Monochrome, Silver & Champagne Tokens
+   ========================================================================== */
+
+:root {
+  /* Black Hole Archive Palette */
+  --archive-void: #000000;
+  --archive-navy: #08090D;
+  --archive-charcoal: #0E1219;
+  --archive-midnight: #151B25;
+  --archive-gold: #D6B77A;
+  --archive-gold-dim: rgba(214, 183, 122, 0.14);
+  --archive-gold-line: rgba(214, 183, 122, 0.38);
+  --archive-ivory: #F4F5F8;
+  --archive-ivory-dim: rgba(244, 245, 248, 0.76);
+  --archive-ivory-faint: rgba(244, 245, 248, 0.5);
+  --archive-border: rgba(244, 245, 248, 0.12);
+  --archive-border-strong: rgba(214, 183, 122, 0.34);
+
+  /* Unified Obsidian Translucent Surfaces (replacing bright light blocks) */
+  --record-ivory: rgba(10, 13, 19, 0.76);
+  --record-beige: rgba(14, 18, 26, 0.82);
+  --record-paper: rgba(18, 23, 33, 0.84);
+  --record-ink: #F4F5F8;
+  --record-ink-soft: rgba(244, 245, 248, 0.78);
+  --record-cobalt: #E5E7EB;
+  --record-cobalt-hover: #FFFFFF;
+  --record-cobalt-tint: rgba(244, 245, 248, 0.08);
+  --record-slate: rgba(244, 245, 248, 0.52);
+  --record-border: rgba(244, 245, 248, 0.12);
+  --record-border-strong: rgba(214, 183, 122, 0.32);
+
+  /* Status & Accents */
+  --status-available: #34D399;
+
+  /* Typography */
+  --font-display: 'Playfair Display', Georgia, 'Times New Roman', serif;
+  --font-heading: 'Space Grotesk', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Spacing & Layout */
+  --container-max: 1200px;
+  --gutter: clamp(20px, 5vw, 64px);
+  --section-pad-y: clamp(72px, 9vw, 120px);
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+
+  /* Motion */
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+  --t-fast: 180ms;
+  --t-med: 320ms;
+  --t-slow: 650ms;
+}
